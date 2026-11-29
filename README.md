@@ -72,13 +72,13 @@ Each new account receives the next available number.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Mandure/Bank-Management-System.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd YOUR_PROJECT_FOLDER
+cd Bank-Management-System
 ```
 
 ### 3. Compile the Program
@@ -116,12 +116,8 @@ The program uses `conio.h` and `_getch()`, which are primarily supported in Wind
 
 ## Author
 
-Developed as a C++ programming project to practice object-oriented programming foundations, functions, vectors, and real-world banking logic.
+Developed as a C++ programming project to practice programming fundamentals, functions, vectors, and real-world banking logic.
 
 ---
 
-<<<<<<< HEAD
 ⭐ If you find this project interesting, consider giving the repository a star!
-=======
-⭐ If you find this project interesting, consider giving the repository a star!
->>>>>>> c2a3fa320a77e0588dcb786e4cefd29976316f79
